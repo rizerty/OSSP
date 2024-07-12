@@ -901,9 +901,13 @@ public class PatientEventTesterEditor : Editor
     private string GenerateClosingCode()
     {
         System.Text.StringBuilder builder = new System.Text.StringBuilder();
+        PatientEventCreator tester = (PatientEventCreator)target;
 
+        if (tester.scormAndEstradaActive)
+        {
+            builder.AppendLine("}");
+        }
         builder.AppendLine("}");
-
 
         return builder.ToString();
     }
