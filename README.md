@@ -6,6 +6,8 @@
 
 A tool developed for the Grand Valley State University Simulation Center and released publicly for the benefit of the greater simulation learning community.
 
+*This tool is not functional or actively being developed due to the deprecation of the Hugging Face Unity API (https://github.com/huggingface/unity-api) which this program is dependent upon. I may explore restoring this program to functionality in the future.*
+
 ### What is the OSSP?
 
 The purpose of this project is to create and freely release a template for creating screen-based simulations of conversing with a "patient" or "client" which uses analytical AI (and *not* generative AI) tools to enable more intuitive and immersive methods of input than are traditional to many screen-based sims. 
